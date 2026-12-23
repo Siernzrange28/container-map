@@ -14,15 +14,16 @@ cd container-map
 python3 cli.py demo
 ```
 
-It opens in your browser with practice folders, not yours. Press **I** to fly. Press **Ctrl-C** in the terminal to stop.
+Wait a few seconds and it prints an address. Open it in your browser. You get seven practice folders, not yours.
+Press **I** to fly. Press **Ctrl-C** in the terminal to stop.
 
-In the demo a script plays the agent, so you don't need an AI account.
+In the demo a script plays the agent, so you don't need an AI account. Everything it makes stays in `~/.cache/container-map`.
 
 ## Use it on your own work
 
 ```
 python3 cli.py doctor ~/work      # checks this computer: Python, git, which agents you have
-python3 cli.py serve ~/work       # opens your map at http://127.0.0.1:7428/
+python3 cli.py serve ~/work       # then open http://127.0.0.1:7428/ in your browser
 ```
 
 Point it at the folder that holds your projects. To give tasks to a real agent you need one of
